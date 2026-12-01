@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.6](https://github.com/ba-itsys/eudi-wallet-simulator/compare/v1.6.5...v1.6.6) (2026-12-01)
+
+
+### Dependencies
+
+* **deps-dev:** bump org.htmlunit:htmlunit from 5.8.0 to 5.9.0 ([28e717d](https://github.com/ba-itsys/eudi-wallet-simulator/commit/28e717d43b8941e2f84cf4aa31f3c87a7d8faa51))
+* **deps:** bump com.nimbusds:nimbus-jose-jwt from 10.10 to 10.11 ([10ce774](https://github.com/ba-itsys/eudi-wallet-simulator/commit/10ce7744bf00a553b2e1f1b3bb1b51f9b489f724))
+
 ## [1.6.5](https://github.com/ba-itsys/eudi-wallet-simulator/compare/v1.6.4...v1.6.5) (2026-11-24)
 
 
