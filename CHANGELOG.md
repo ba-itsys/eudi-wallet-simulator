@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.7](https://github.com/ba-itsys/eudi-wallet-simulator/compare/v1.6.6...v1.6.7) (2026-12-18)
+
+
+### Dependencies
+
+* **deps:** bump com.nimbusds:nimbus-jose-jwt from 10.11 to 10.11.1 ([2d79f3e](https://github.com/ba-itsys/eudi-wallet-simulator/commit/2d79f3e6e325fd7e0224c5a9af5e8da20790c960))
+
 ## [1.6.6](https://github.com/ba-itsys/eudi-wallet-simulator/compare/v1.6.5...v1.6.6) (2026-12-01)
 
 
