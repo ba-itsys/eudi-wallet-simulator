@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.6.8](https://github.com/ba-itsys/eudi-wallet-simulator/compare/v1.6.7...v1.6.8) (2026-12-22)
+
+
+### Dependencies
+
+* **deps-dev:** bump org.htmlunit:htmlunit from 5.9.0 to 5.10.0 ([def8015](https://github.com/ba-itsys/eudi-wallet-simulator/commit/def801585a88871435b492de3a6234ba589f746d))
+* **deps:** bump com.authlete:sd-jwt from 1.11 to 1.12 ([4376a95](https://github.com/ba-itsys/eudi-wallet-simulator/commit/4376a95bff94aa7e4230b543c6745077065ddb4d))
+* **deps:** bump org.springframework.boot:spring-boot-starter-parent ([1de59d3](https://github.com/ba-itsys/eudi-wallet-simulator/commit/1de59d366fe84f6c4f9c2b38bcd1f1988d8b9685))
+
 ## [1.6.7](https://github.com/ba-itsys/eudi-wallet-simulator/compare/v1.6.6...v1.6.7) (2026-12-18)
 
 
